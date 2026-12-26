@@ -1,0 +1,11 @@
+Species,Accession,NCBI_Description,NCBI_Organism,Local_Length,NCBI_Length,Description_Check,Sequence_Check,Sequence_Identity_Percentage,Status,Error
+chicken,P67881.2,RecName: Full=Cytochrome c,Gallus gallus,105,105,PASSED,EXACT MATCH,100.0,VERIFIED,
+chimpanzee,P99998.2,RecName: Full=Cytochrome c,Pan troglodytes,105,105,PASSED,EXACT MATCH,100.0,VERIFIED,
+cow,KAO3529537.1,Cytochrome c [Bos taurus],Bos taurus,105,105,PASSED,EXACT MATCH,100.0,VERIFIED,
+frog,NP_001085462.1,"cytochrome c, somatic A [Xenopus laevis]",Xenopus laevis,105,105,PASSED,EXACT MATCH,100.0,VERIFIED,
+fruit_fly,NP_001285984.1,"cytochrome c proximal, isoform B [Drosophila melanogaster]",Drosophila melanogaster,108,108,PASSED,EXACT MATCH,100.0,VERIFIED,
+human,P99999.2,RecName: Full=Cytochrome c,Homo sapiens,105,105,PASSED,EXACT MATCH,100.0,VERIFIED,
+mouse,AEP27246.1,cytochrome c [Mus musculus],Mus musculus,105,105,PASSED,EXACT MATCH,100.0,VERIFIED,
+rat,AAA21711.1,cytochrome c [Rattus norvegicus],Rattus norvegicus,105,105,PASSED,EXACT MATCH,100.0,VERIFIED,
+yeast,NP_012582.1,cytochrome c isoform 1 [Saccharomyces cerevisiae S288C],Saccharomyces cerevisiae S288C,109,109,PASSED,EXACT MATCH,100.0,VERIFIED,
+zebrafish,Q6IQM2.3,RecName: Full=Cytochrome c,Danio rerio,104,104,PASSED,EXACT MATCH,100.0,VERIFIED,
